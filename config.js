@@ -1,7 +1,7 @@
 // Satu-satunya file yang biasanya perlu diubah untuk operasional sehari-hari.
 const CONFIG = {
   // Tempel URL Web App dari Apps Script di sini (lihat SETUP.md langkah 4)
-  API_URL: "https://script.google.com/macros/s/AKfycbwopFLqDCVJV9yQWlD-PUf05heYaZxChMyBrF5dBQHgilpy3-lXQom-A2vgDTYMDsFP/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbyqD0RIBPgJGFMhY7jgGEMVWHxAvIvlNdHCdC6qS2qJ1GEq1eLCOS9EljNmP6PAcVdNkw/exec",
 
   // Nama sekolah, tampil di judul halaman
   SCHOOL_NAME: "SMAIT Al Haraki",
